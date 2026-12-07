@@ -2,6 +2,7 @@ fun main() {
     Fungus()
     Alpharius()
     Exodus()
+    print(Sum(3, 4))
 }
 
 fun Alpharius() {
@@ -13,4 +14,8 @@ fun Fungus() {
 }
 fun Exodus(){
     println("I'm not Alpharius")
+}
+
+fun Sum(a: Int, b: Int): Int {
+    return a * b
 }
